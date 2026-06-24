@@ -1,0 +1,2 @@
+hi, i am learning git amend rightnow!
+now i am making changes to file to learn how it works
